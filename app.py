@@ -31,6 +31,27 @@ st.set_page_config(
 
 st.markdown("""
 <style>
+
+/* Dashboard metric cards */
+div[data-testid="stMetric"] {
+    background-color: #12352b !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    border: 1px solid #246b52 !important;
+}
+
+/* Metric labels */
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricLabel"] p {
+    color: #d1fae5 !important;
+}
+
+/* Metric values */
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] div {
+    color: #ffffff !important;
+}
+
 .main {
     background-color: #f5f7fb;
 }
